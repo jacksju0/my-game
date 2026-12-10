@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>가위바위보</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game">
+    <h1>가위바위보</h1>
+    <p class="sub">3판 승부 · 먼저 2승 하면 승리!</p>
+
+    <section class="score" aria-live="polite">
+      <div class="score-box"><span>나</span><strong id="player-score">0</strong></div>
+      <div class="round" id="round-info">1판</div>
+      <div class="score-box"><span>컴퓨터</span><strong id="computer-score">0</strong></div>
+    </section>
+
+    <section class="arena">
+      <div class="hand" id="player-hand">❔</div>
+      <div class="vs">VS</div>
+      <div class="hand" id="computer-hand">❔</div>
+    </section>
+
+    <p class="message" id="message" aria-live="polite">무엇을 낼까요?</p>
+
+    <section class="choices" id="choices">
+      <button class="choice" data-choice="scissors"><span>✌️</span>가위</button>
+      <button class="choice" data-choice="rock"><span>✊</span>바위</button>
+      <button class="choice" data-choice="paper"><span>🖐️</span>보</button>
+    </section>
+
+    <section class="result hidden" id="result">
+      <h2 id="result-title"></h2>
+      <p id="result-detail"></p>
+      <button class="restart" id="restart">다시하기</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
